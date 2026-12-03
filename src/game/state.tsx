@@ -24,6 +24,8 @@ export interface GameState {
   reserved: number[];
   /** Roster indexes of units already replaced via Call for Reinforcements. */
   reinforced: number[];
+  /** Turn (see turnKey) in which I last used Call for Reinforcements: once per turn. */
+  reinforcedTurn?: string;
   /** Boon ids gained, per roster entry. */
   boons: Record<number, string[]>;
   /** Army tally (see Spearhead.counter). */
@@ -56,6 +58,8 @@ export interface OpponentState {
   enhancementId?: string;
   damage: Record<number, number>;
   reinforced: number[];
+  /** Turn (see turnKey) in which they last used Call for Reinforcements. */
+  reinforcedTurn?: string;
 }
 
 export interface Twist {
@@ -74,6 +78,16 @@ export interface TurnScore {
 
 export const MAX_TACTIC_HAND = 3;
 
+/** Identifies the current player turn: "round:turn" (turn 0 = start of round). */
+export function turnKey(game: Pick<GameState, 'round' | 'stepIndex'>) {
+  return `${game.round}:${turnIndex(game.stepIndex)}`;
+}
+
+/** Call for Reinforcements already used this turn (works on opponentGame too). */
+export function reinforcedThisTurn(game: GameState) {
+  return game.reinforcedTurn === turnKey(game);
+}
+
 /** Spearhead realm battlefields: objectives named after godbeasts (Dracothion in the centre). */
 export const OBJECTIVES = ['Dracothion', 'Vulcatrix', 'Nagendra', 'Ignax', 'Behemat'];
 const noObjectives = () => OBJECTIVES.map(() => null as Player | null);
@@ -84,6 +98,11 @@ export function objectiveCounts(game: GameState): Record<Player, number> {
     me: game.objectives.filter((o) => o === 'me').length,
     opp: game.objectives.filter((o) => o === 'opp').length,
   };
+}
+
+/** End-of-turn objective VP (Spearhead): 1 for holding 1+, 1 for 2+, 1 for holding more than the opponent. */
+export function objectiveChecks(mine: number, theirs: number) {
+  return { one: mine >= 1, two: mine >= 2, more: mine > theirs };
 }
 
 type Action =
@@ -129,7 +148,7 @@ const STORAGE_KEY = 'spearhead-game-v1';
 
 const emptyScores = () => Array.from({ length: ROUNDS }, () => 0);
 
-function reducer(state: GameState | null, action: Action): GameState | null {
+export function reducer(state: GameState | null, action: Action): GameState | null {
   // Older saves predate some fields.
   if (action.type === 'load')
     return action.state && {
@@ -252,9 +271,15 @@ function reducer(state: GameState | null, action: Action): GameState | null {
     case 'reinforce': {
       // The replacement unit comes back at full strength.
       const i = action.rosterIndex;
-      if (state.reinforced.includes(i)) return state;
+      if (state.reinforced.includes(i) || reinforcedThisTurn(state)) return state;
       // The replacement is a fresh unit: it loses any boons the original had gained.
-      return { ...state, damage: { ...state.damage, [i]: 0 }, reinforced: [...state.reinforced, i], boons: { ...state.boons, [i]: [] } };
+      return {
+        ...state,
+        damage: { ...state.damage, [i]: 0 },
+        reinforced: [...state.reinforced, i],
+        reinforcedTurn: turnKey(state),
+        boons: { ...state.boons, [i]: [] },
+      };
     }
     case 'counter': {
       const clamp = (v: number) => Math.min(action.max ?? Infinity, Math.max(0, v));
@@ -271,10 +296,15 @@ function reducer(state: GameState | null, action: Action): GameState | null {
     }
     case 'oppReinforce': {
       const opp = state.opp;
-      if (!opp || opp.reinforced.includes(action.rosterIndex)) return state;
+      if (!opp || opp.reinforced.includes(action.rosterIndex) || opp.reinforcedTurn === turnKey(state)) return state;
       return {
         ...state,
-        opp: { ...opp, damage: { ...opp.damage, [action.rosterIndex]: 0 }, reinforced: [...opp.reinforced, action.rosterIndex] },
+        opp: {
+          ...opp,
+          damage: { ...opp.damage, [action.rosterIndex]: 0 },
+          reinforced: [...opp.reinforced, action.rosterIndex],
+          reinforcedTurn: turnKey(state),
+        },
       };
     }
     case 'cycleObjective': {

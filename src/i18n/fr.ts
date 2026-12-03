@@ -461,4 +461,6 @@ export const FR: Record<string, string> = {
   "If your opponent goes first: double turn, but as underdog by {n} VP they still draw cards.": "Si ton adversaire joue en premier : double tour, mais en outsider avec {n} pts de retard il pioche quand même.",
   "If your opponent goes first: double turn, so they draw no battle tactic cards this round.": "Si ton adversaire joue en premier : double tour, donc il ne pioche aucune carte tactique ce round.",
   "No draw this round": "Pas de pioche ce round",
+  "Call for Reinforcements: already used this turn (once per turn).": "Appel de renforts : déjà utilisé ce tour (une fois par tour).",
+  "They already called for reinforcements this turn (once per turn).": "Il a déjà fait un Appel de renforts ce tour (une fois par tour).",
 };

@@ -14,7 +14,7 @@ import {
   passivesFor,
   unitHealth,
 } from '../game/alerts';
-import { useGame, type GameState } from '../game/state';
+import { reinforcedThisTurn, useGame, type GameState } from '../game/state';
 import type { Step } from '../game/timeline';
 import { SpearheadThumb, UnitThumb } from './art';
 import { AbilityView, Btn, Card, SectionTitle, styles } from './components';
@@ -211,7 +211,11 @@ export function OpponentPanel({ game, step }: { game: GameState; step: Step }) {
                 </View>
                 {canReinforce ? (
                   <View style={{ marginTop: 8 }}>
-                    <Btn small label={t('They called for reinforcements')} color={C.ok} onPress={() => dispatch({ type: 'oppReinforce', rosterIndex: i })} />
+                    {reinforcedThisTurn(oppGame) ? (
+                      <Text style={styles.muted}>{t('They already called for reinforcements this turn (once per turn).')}</Text>
+                    ) : (
+                      <Btn small label={t('They called for reinforcements')} color={C.ok} onPress={() => dispatch({ type: 'oppReinforce', rosterIndex: i })} />
+                    )}
                   </View>
                 ) : null}
               </Card>

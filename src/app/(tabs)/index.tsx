@@ -20,7 +20,7 @@ import {
 } from '../../game/alerts';
 import { useHistory } from '../../game/history';
 import { usePrefs } from '../../game/prefs';
-import { totalScore, useGame, usedScope, type GameState } from '../../game/state';
+import { reinforcedThisTurn, totalScore, useGame, usedScope, type GameState } from '../../game/state';
 import { ROUNDS, roundSteps, STEP_HINTS, type Player } from '../../game/timeline';
 import { SpearheadThumb, UnitThumb } from '../../ui/art';
 import { OpponentPanel, OpponentPicker, type OppPick } from '../../ui/opponent';
@@ -594,7 +594,11 @@ function Units({ sh, game }: { sh: Spearhead; game: GameState }) {
             ) : null}
             {canReinforce ? (
               <View style={{ marginTop: 8 }}>
-                <Btn small label={t('Call for Reinforcements (full-strength replacement)')} color={C.ok} onPress={() => dispatch({ type: 'reinforce', rosterIndex: i })} />
+                {reinforcedThisTurn(game) ? (
+                  <Text style={styles.muted}>{t('Call for Reinforcements: already used this turn (once per turn).')}</Text>
+                ) : (
+                  <Btn small label={t('Call for Reinforcements (full-strength replacement)')} color={C.ok} onPress={() => dispatch({ type: 'reinforce', rosterIndex: i })} />
+                )}
               </View>
             ) : game.reinforced.includes(i) ? (
               <Text style={[styles.muted, { marginTop: 4 }]}>{t('Replacement unit (reinforcements used)')}</Text>

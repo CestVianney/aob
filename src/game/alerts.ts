@@ -115,6 +115,7 @@ export function opponentGame(game: GameState): GameState | null {
     enhancementId: o.enhancementId ?? '',
     damage: o.damage,
     reinforced: o.reinforced,
+    reinforcedTurn: o.reinforcedTurn,
     arrived: sh.roster.map((_, i) => i),
     reserved: [],
     boons: {},

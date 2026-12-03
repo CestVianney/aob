@@ -5,7 +5,7 @@ import { spearheadById, unitById } from '../data/spearheads';
 import type { Spearhead } from '../data/types';
 import { t, tn } from '../i18n';
 import { hasReinforcements, isDestroyed, isInReserve, opponentGame, unitHealth } from './alerts';
-import { totalScore, type GameState } from './state';
+import { reinforcedThisTurn, totalScore, type GameState } from './state';
 import { ROUNDS, turnIndex, type Player, type Step } from './timeline';
 
 export type Tone = 'warn' | 'info';
@@ -119,7 +119,7 @@ export function ruleReminders(sh: Spearhead, game: GameState, step: Step): Remin
       const s = game.opp && spearheadById(game.opp.spearheadId);
       return g && s ? { sh: s, game: g } : null;
     })();
-    const units = side ? reinforceable(side.sh, side.game) : [];
+    const units = side && !reinforcedThisTurn(side.game) ? reinforceable(side.sh, side.game) : [];
     if (side && units.length)
       list.push({
         id: 'reinforcements',
