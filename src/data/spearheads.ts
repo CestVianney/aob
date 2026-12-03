@@ -822,7 +822,7 @@ export const UNITS: Unit[] = [
         id: 'king-of-shambling-bones',
         name: 'King of Shambling Bones',
         timing: { phase: 'hero', turn: 'yours' },
-        declare: 'A friendly Deathrattle unit wholly within 12" of this unit; roll a dice.',
+        declare: 'A friendly unit wholly within 12" of this unit; roll a dice.',
         effect: 'On 2+, +1 to hit for its combat attacks for the rest of the turn.',
       },
     ],
@@ -3097,8 +3097,8 @@ export const UNITS: Unit[] = [
         id: 'bomb-racks',
         name: 'Bomb Racks',
         timing: { phase: 'movement', turn: 'yours', limit: 'oncePerBattle' },
-        declare: 'An enemy unit this unit passed across this phase; roll a dice.',
-        effect: 'On 2+, D3 mortal damage to the target.',
+        declare: 'An enemy unit this unit passed across this phase.',
+        effect: 'D3+1 mortal damage to the target.',
       },
     ],
   },
@@ -4238,7 +4238,7 @@ export const UNITS: Unit[] = [
         id: 'get-stuck-in-ladz',
         name: 'Get Stuck In, Ladz!',
         timing: { phase: 'hero', turn: 'yours' },
-        declare: 'This unit or a friendly BRUTE unit wholly within 12" of it; roll a dice.',
+        declare: 'A friendly unit wholly within 12" of this unit; roll a dice.',
         effect: 'On 2+, +1 Attacks on the target’s melee weapons until the start of your next turn.',
       },
     ],
@@ -5365,7 +5365,7 @@ export const SPEARHEADS: Spearhead[] = [
       { unitId: 'std-chaos-chariot', models: 1 },
       { unitId: 'std-chaos-warriors', models: 5 },
       { unitId: 'std-chaos-warriors', models: 5 },
-      { unitId: 'std-chaos-knights', models: 5 },
+      { unitId: 'std-chaos-knights', models: 5, reserve: true },
     ],
     battleTraits: [
       {
@@ -5375,13 +5375,20 @@ export const SPEARHEADS: Spearhead[] = [
         declare: 'A friendly unit contesting an objective your opponent doesn’t control and not in combat, or a unit that destroyed an enemy unit this turn.',
         effect: 'Roll D6 on the Eye of the Gods table; the unit keeps the result for the battle (record it on the unit card). 1: no effect. 2: Ward of Tzeentch. 3: Grace of Slaanesh. 4: Blessing of Nurgle. 5: Fury of Khorne. 6: pick any. Gaining the same one twice doesn’t stack.',
       },
+      {
+        id: 'dreaded-arrival',
+        name: 'Dreaded Arrival',
+        timing: { phase: 'movement', turn: 'yours', fromRound: 2 },
+        needsReserve: true,
+        effect: 'Your Chaos Knights are not deployed. From round 2, set them up wholly within your territory, within 1" of a battlefield edge and more than 6" from all enemy units.',
+      },
     ],
     regimentAbilities: [
       {
         id: 'the-dread-banner',
         name: 'The Dread Banner',
         timing: { phase: 'startOfRound', turn: 'any', limit: 'oncePerBattle', toRound: 1 },
-        declare: 'A friendly Chaos Warriors or Chaos Knights unit.',
+        declare: 'A friendly Chaos Warriors unit.',
         effect: 'Roll on the Eye of the Gods table for it immediately.',
       },
       {
@@ -7046,7 +7053,7 @@ export const SPEARHEADS: Spearhead[] = [
       {
         id: 'flankin-force',
         name: 'Flankin’ Force',
-        timing: { phase: 'startOfRound', turn: 'any', limit: 'oncePerBattle', toRound: 1 },
+        timing: { phase: 'deployment', turn: 'any', limit: 'oncePerBattle' },
         effect: 'Pick up to 2 friendly units: remove them and set them up again anywhere more than 6" from all enemy units.',
       },
       {
@@ -7073,7 +7080,7 @@ export const SPEARHEADS: Spearhead[] = [
       {
         id: 'sunsteala-shard',
         name: 'Sunsteala Shard',
-        timing: { phase: 'shooting', turn: 'enemy', limit: 'oncePerBattle' },
+        timing: { phase: 'movement', turn: 'enemy', limit: 'oncePerBattle' },
         effect: 'For the rest of the turn, friendly units wholly within 6" of your general cannot be targeted by shooting attacks, unless the attacker is in combat with them.',
       },
       {
@@ -8163,7 +8170,7 @@ export const SPEARHEADS: Spearhead[] = [
         name: 'Unholy Visage',
         timing: { phase: 'hero', turn: 'yours' },
         declare: 'A visible enemy unit within 6" of your general; roll a dice.',
-        effect: 'On 3+, the target must immediately Retreat as if it were the enemy movement phase.',
+        effect: 'On 3+, the target must immediately Retreat as if it were the enemy movement phase. Then, if it is still in combat, 2D3 mortal damage to it.',
       },
       {
         id: 'tales-of-horror',
@@ -9051,7 +9058,7 @@ export const SPEARHEADS: Spearhead[] = [
       {
         id: 'vengeance-of-azyr',
         name: 'Vengeance of Azyr',
-        timing: { phase: 'endOfTurn', turn: 'any' },
+        timing: { phase: 'endOfTurn', turn: 'any', limit: 'oncePerTurnArmy' },
         declare: 'Each enemy unit in combat with a friendly SAURUS unit.',
         effect: 'Roll a dice for each: on 4+, 1 mortal damage to it.',
       },

@@ -1,0 +1,390 @@
+{
+  "reviewed": "2026-12-03",
+  "documents": [
+    {
+      "slug": "core-rules-spearhead-rules-terrain-list-and-glossary",
+      "title": "Core Rules, Spearhead Rules, Terrain list and Glossary",
+      "file": "eng_aos_core&key_the-rules_apr25-t7q3fbv0zb-bit50crc5k.pdf",
+      "lastUpdated": "2025-04-02",
+      "category": "core"
+    },
+    {
+      "slug": "rules-updates",
+      "title": "Rules Updates",
+      "file": "eng_18-11_aos_core&key_rules_updates-rpedzeoxhy-dfkljutao4.pdf",
+      "lastUpdated": "2026-11-18",
+      "category": "core"
+    },
+    {
+      "slug": "spearhead-blades-of-khorne-fangs-of-the-blood-god",
+      "title": "Spearhead: Blades of Khorne - Fangs of the Blood God",
+      "file": "eng_01-04_aos_spearhead_blades_of_khorne_fangs_of_the_blood_god-ka6n0z20jt-aeqz1vbnku.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-blades-of-khorne-gore-pilgrims",
+      "title": "Spearhead: Blades of Khorne - Gore Pilgrims",
+      "file": "eng_01-04_aos_spearhead_blades_of_khorne_bloodbound_gore_pilgrims-r1xwzo5jaf-hkweqb74wl.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-cities-of-sigmar-castelite-company",
+      "title": "Spearhead: Cities of Sigmar - Castelite Company",
+      "file": "eng_01-04_aos_spearhead_cities_of_sigmar_castelite_company-nthmiu00z3-olrqpo2lat.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-cities-of-sigmar-fusil-platoon",
+      "title": "Spearhead: Cities of Sigmar - Fusil Platoon",
+      "file": "eng_01-04_aos_spearhead_cities_of_sigmar_fusil_platoon-ps3dhpiflc-3fboq1inns.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-cities-of-sigmar-zenestras-zealots",
+      "title": "Spearhead: Cities of Sigmar - Zenestra's Zealots",
+      "file": "eng_13-05_aos_spearhead_cities_of_sigmar_zenestra-s_zealots-jiv98kvc9n-nhjktzu4pc.pdf",
+      "lastUpdated": "2026-05-15",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-city-of-ash",
+      "title": "Spearhead: City of Ash",
+      "file": "eng_15-04_aos_spearhead_city_of_ash_gaming_pack-0mp6ikgdep-heefiiargp.pdf",
+      "lastUpdated": "2026-04-15",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-daughters-of-khaine-heartflayer-troupe",
+      "title": "Spearhead: Daughters of Khaine - Heartflayer Troupe",
+      "file": "eng_28-10_aos_spearhead_daughetrs_of_khaine_heartflayer_troupe-quzpujyq4t-4ufmxrkoky.pdf",
+      "lastUpdated": "2026-10-28",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-daughters-of-khaine-khainite-shadow-coven",
+      "title": "Spearhead: Daughters of Khaine - Khainite Shadow Coven",
+      "file": "eng_25-03_aos_spearhead_daughters_of_khaine_khainite_shadow_coven-kcxewlylck-jc3xxv1v2v.pdf",
+      "lastUpdated": "2026-03-25",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-disciples-of-tzeentch",
+      "title": "Spearhead: Disciples of Tzeentch - Tzaangor Warflocks",
+      "file": "eng_04-02_aos_spearhead_disciples_of_tzeentch-4mldohmkit-qcunidsq7c.pdf",
+      "lastUpdated": "2026-02-04",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-disciples-of-tzeentch-fluxblade-coven",
+      "title": "Spearhead: Disciples of Tzeentch - Fluxblade Coven",
+      "file": "eng_01-04_aos_spearhead_disciples_of_tzeentch_fluxblade_coven-maph6dtofo-iasdohuesc.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-doubles",
+      "title": "Spearhead Doubles",
+      "file": "eng_14-12_aos_spearhead_doubles-0mbddn5ccu-8rp55iunvh.pdf",
+      "lastUpdated": "2025-12-14",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-flesh-eater-courts-carrion-retainers",
+      "title": "Spearhead: Flesh Eater-Courts - Carrion Retainers",
+      "file": "eng_12-11_aos_spearhead_flesh_eater_courts_carrion_retainers-p8mhioxip3-ugpcbnaxvq.pdf",
+      "lastUpdated": "2025-11-12",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-flesh-eater-courts-charnel-watch",
+      "title": "Spearhead: Flesh-eater Courts - Charnel Watch",
+      "file": "eng_aug25_aos_spearhead_rules_fec-2e0llsv3kw-gnsahcoz34.pdf",
+      "lastUpdated": "2025-08-27",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-fyreslayers-saga-axeband",
+      "title": "Spearhead: Fyreslayers - Saga Axeband",
+      "file": "eng_aos_spearhead_fyreslayers_saga_axeband-9bngjzbzg0-d3q2qoqm5r.pdf",
+      "lastUpdated": "2026-03-25",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-gloomspite-gitz-bad-moon-madmob",
+      "title": "Spearhead: Gloomspite Gitz - Bad Moon Madmob",
+      "file": "eng_01-04_aos_spearhead_gloomspite_gitz_bad_moon_madmob-x8uml0kiyo-xpyifmywuh.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-gloomspite-gitz-snarlpack-huntaz",
+      "title": "Spearhead: Gloomspite Gitz - Snarlpack Huntaz",
+      "file": "eng_01-04_aos_spearhead_gloomspite_gitz_snarlpack_hunters-dk3amzdenf-1dhez0axxu.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-hedonites-of-slaanesh-blades-of-the-lurid-dream",
+      "title": "Spearhead: Hedonites of Slaanesh - Blades of The Lurid Dream",
+      "file": "eng_29-06_aos_spearhead_hedonites_of_slaanesh_blades_of_the_lurid_dream-pz0rmwhqem-kdikh1iuy5.pdf",
+      "lastUpdated": "2026-06-29",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-hedonites-of-slaanesh-epicurean-revellers",
+      "title": "Spearhead: Hedonites of Slaanesh - Epicurean Revellers",
+      "file": "eng_17-06_aos_spearhead_hedonites_of_slaanesh_epicurean_revellers-h8enq2lijh-3uxfyepywh.pdf",
+      "lastUpdated": "2026-06-17",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-helsmiths-of-hashut-helforge-host",
+      "title": "Spearhead: Helsmiths of Hashut - Helforge Host",
+      "file": "eng_01-04_aos_spearhead_helsmiths_of_hashut_helforge_host-f9jrp14new-ugnb0veptj.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-idoneth-deepkin",
+      "title": "Spearhead: Idoneth Deepkin - Akhelian Tide Guard",
+      "file": "eng_aos4_idoneth_deepkin_spearhead_rules-wa1tiv6csl-bndmddnja9.pdf",
+      "lastUpdated": "2025-07-16",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-idoneth-deepkin-soulraid-hunt",
+      "title": "Spearhead: Idoneth Deepkin - Soulraid Hunt",
+      "file": "eng_01-04_aos_spearhead_idoneth_deepkin_soulraid_hunt-ymkq3pu04e-aymk0cvmbn.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-kharadron-overlords-grundstok-trailblazers",
+      "title": "Spearhead: Kharadron Overlords - Grundstok Trailblazers",
+      "file": "eng_01-04_aos_spearhead_kharadron_overlords_grundstok_trailblazers-sthwiusou1-9tilsswcap.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-kharadron-overlords-skyhammer-task-force",
+      "title": "Spearhead: Kharadron Overlords - Skyhammer Task Force",
+      "file": "eng_12-11_aos_spearhead_kharadron_overlords_skyhammer_task_force-juxkvk8zj2-scpnhbxwwv.pdf",
+      "lastUpdated": "2025-11-12",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-khazalite-holds-drakkbluds-clanguard",
+      "title": "Spearhead: Khazalite Holds - Drakkblud's Clanguard",
+      "file": "eng_14-10_aos_spearhead_khazalite_holds-shcacqevsu-zsowidtqlq.pdf",
+      "lastUpdated": "2026-10-14",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-lumineth-realm-lords",
+      "title": "Spearhead: Lumineth Realm-lords - Hurakan Vanguard",
+      "file": "eng_04-02_aos_spearhead_lumineth_realmlords-5ruf50utef-0atmxv5lpx.pdf",
+      "lastUpdated": "2026-02-04",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-lumineth-realm-lords-glittering-phalanx",
+      "title": "Spearhead: Lumineth Realm-lords - Glittering Phalanx",
+      "file": "eng_01-04_aos_spearhead_lumineth_realmlords_glittering_phalanx-vc5h4mvert-lcmzbvmqq9.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-maggotkin-of-nurgle-bleak-host",
+      "title": "Spearhead: Maggotkin of Nurgle - Bleak Host",
+      "file": "eng_01-04_aos_spearhead_maggotkin_of_nurgle_bleak_host-anonar5akg-es9llpugle.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-maggotkin-of-nurgle-bubonic-cell",
+      "title": "Spearhead: Maggotkin of Nurgle - Bubonic Cell",
+      "file": "eng_23-09_aos_spearhead_maggotkin_of_nurgle_bubonic_cell-i5dbcdp8vl-aaeheqk1x1.pdf",
+      "lastUpdated": "2026-09-23",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-nighthaunt-cursed-shacklehorde",
+      "title": "Spearhead: Nighthaunt - Cursed Shacklehorde",
+      "file": "eng_29-04_aos_spearhead_nighthaunt_cursed_shacklehorde-br9d6bfwzt-4k0qp3is9x.pdf",
+      "lastUpdated": "2026-04-29",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-nighthaunt-slasher-host",
+      "title": "Spearhead: Nighthaunt - Slasher Host",
+      "file": "eng_28-10_aos_spearhead_nighthaunt_slasher_host-mppoj82i9m-j3gforgl2c.pdf",
+      "lastUpdated": "2026-10-28",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-ogor-mawtribes-scrapglutt",
+      "title": "Spearhead: Ogor Mawtribes - Scrapglutt",
+      "file": "eng_01-04_aos_spearhead_ogor_mawtribes_scrapglutt-rscn8zyfsn-ersmm4yxe3.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-ogor-mawtribes-tyrants-bellow",
+      "title": "Spearhead: Ogor Mawtribes - Tyrant's Bellow",
+      "file": "eng_aos_spearhead_ogor_tyrant-s_bellow-2x4dua4hul-ybq3296fth.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-ogor-mawtribes-warglutt-marauders",
+      "title": "Spearhead: Ogor Mawtribes - Warglutt Marauders",
+      "file": "eng_15-07_aos_spearhead_ogor_mawtribes_warglutt_marauders-l0ewnuqqj7-sqi5tjabsr.pdf",
+      "lastUpdated": "2026-07-15",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-orruk-warclans-ironjawz-bigmob",
+      "title": "Spearhead: Orruk Warclans - Ironjawz Bigmob",
+      "file": "eng_01-04_aos_spearhead_orruk_warclans_ironjawz_bigmob-ihpwqzmdpv-nkwwjlzs0m.pdf",
+      "lastUpdated": "2025-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-orruk-warclans-swampskulka-gang",
+      "title": "Spearhead: Orruk Warclans - Swampskulka Gang",
+      "file": "eng_28-10_aos_spearhead_orruk_warclans_swampskulka_gang-shxetp9fds-2hkkpb8ssh.pdf",
+      "lastUpdated": "2026-10-28",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-ossiarch-bonereapers-kavalos-vanguard",
+      "title": "Spearhead: Ossiarch Bonereapers - Kavalos Vanguard",
+      "file": "eng_18-02_aos_spearhead_ossiarch_bonereapers_kavalos_vanguard-jbqptot5r8-wv7o91pzot.pdf",
+      "lastUpdated": "2026-02-18",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-ossiarch-bonereapers-mortisan-elite",
+      "title": "Spearhead: Ossiarch Bonereapers - Mortisan Elite",
+      "file": "eng_jun25_aos_spearhead_ossiarchbr_rules-oyqrmemltw-ba87liamqd.pdf",
+      "lastUpdated": "2025-06-11",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-ossiarch-bonereapers-tithe-reaper-echelon",
+      "title": "Spearhead: Ossiarch Bonereapers - Tithe-Reaper Echelon",
+      "file": "eng_aos_spearhead_fire_and_jade_obr-x8j1lrc6kr-slfvyoftwm.pdf",
+      "lastUpdated": "2026-02-18",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-reference",
+      "title": "Spearhead Reference",
+      "file": "ageofsigmar_corerules&keydownloads_spearheadreferece_eng_24.09-jrpbcnzwuu.pdf",
+      "lastUpdated": "2024-09-16",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-rules-module-desolation-of-the-mortal-realms",
+      "title": "Spearhead Rules Module: Desolation of the Mortal Realms",
+      "file": "eng_08-08_aos_other_rules_spearhead_rules_module_desolation_of_the_mortal_realms-ttpg1obflk-vw3epzd1yc.pdf",
+      "lastUpdated": "2025-08-08",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-seraphon-claws-of-tepok",
+      "title": "Spearhead: Seraphon - Claws of Tepok",
+      "file": "eng_aos_spearhead_seraphon_claws_of_tepok-foprt6vye9-tga1gjulwn.pdf",
+      "lastUpdated": "2026-11-25",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-seraphon-starscale-warhost",
+      "title": "Spearhead: Seraphon - Starscale Warhost",
+      "file": "eng_aos_spearhead_seraphon_starscale_warhost-4ipgg8d3kx-kpmzdbylav.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-seraphon-sundblooded-prowlers",
+      "title": "Spearhead: Seraphon - Sunblooded Prowlers",
+      "file": "eng_28-10_aos_spearhead_seraphon_sunblooded_prowlers-2tmuxx6dbn-v5adn2jsz2.pdf",
+      "lastUpdated": "2026-10-28",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-skaven-gnawfeast-clawpackc-and-warpspark-clawpack",
+      "title": "Spearhead: Skaven – Gnawfeast Clawpack and Warpspark Clawpack",
+      "file": "eng_01-04_aos_spearhead_skaven_gnawfeast_clawpack-zorddipson-dpnghi1nvc.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-slaves-to-darkness-bloodwind-legion",
+      "title": "Spearhead: Slaves to Darkness - Bloodwind Legion",
+      "file": "eng_spearhead_slaves_to_darkness.27-dqd6t0o4ny.pdf",
+      "lastUpdated": "2024-11-27",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-slaves-to-darkness-darkoath-raiders",
+      "title": "Spearhead: Slaves To Darkness - Darkoath Raiders",
+      "file": "eng_01-04_aos_spearhead_slaves_to_darkness_darkoath_raiders-mcmbaocpba-1o87y80z16.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-sons-of-behemat-stone-lobbas",
+      "title": "Spearhead: Sons of Behemat - Stone Lobbas",
+      "file": "eng_09-09_warhammer_age_of_sigmar_spearhead_sons_of_behemat_stone_lobbas-3xyjzwhip1-qjombu1qss.pdf",
+      "lastUpdated": "2026-09-09",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-sons-of-behemat-wallsmasher-stomp",
+      "title": "Spearhead: Sons of Behemat - Wallsmasher Stomp",
+      "file": "eng_aos_spearhead_sons_of_behemat_wallsmasher_stomp-pixgkvvzk0-hh6q2dgl7y.pdf",
+      "lastUpdated": "2026-03-25",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-soulblight-gravelords",
+      "title": "Spearhead: Soulblight Gravelords – Deathrattle Tomb Host",
+      "file": "eng_01-04_aos_spearhead_soulblight_gravelords_deathrattle_tomb_host-yfcq06h2aq-h5hdzqs0hi.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-soulblight-gravelords-bloodcrave-hunt",
+      "title": "Spearhead: Soulblight Gravelords - Bloodcrave Hunt",
+      "file": "eng_01-04_aos_spearhead_soulblight_gravelords_bloodcrave_hunt-vdg57qq6dt-h7hylvvtke.pdf",
+      "lastUpdated": "2026-04-01",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-stormcast-eternals-yndrastas-spearhead-and-vigilant-brotherhood",
+      "title": "Spearhead: Stormcast Eternals - Yndrasta’s Spearhead and Vigilant Brotherhood",
+      "file": "eng_aos_spearhead_stormcast_eternals_dec_24-jyo1gqr2pm-0e3gf5ydzh.pdf",
+      "lastUpdated": "2024-12-18",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-sylvaneth-bitterbark-copse",
+      "title": "Spearhead: Sylvaneth - Bitterbark Copse",
+      "file": "eng_aos_spearhead_sylvaneth_bitterbark-copse-jqmpmca0ca-baul2djdaq.pdf",
+      "lastUpdated": "2026-03-25",
+      "category": "spearhead"
+    },
+    {
+      "slug": "spearhead-sylvaneth-spitewing-flight",
+      "title": "Spearhead: Sylvaneth - Spitewing Flight",
+      "file": "eng_25-03_aos_spearhead_spitewing_flight_sylvaneth-rtiguzvyhx-f7di7yhcim.pdf",
+      "lastUpdated": "2026-03-25",
+      "category": "spearhead"
+    }
+  ]
+}

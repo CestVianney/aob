@@ -3,6 +3,7 @@ import { Linking, Pressable, ScrollView, Text, View } from 'react-native';
 import { spearheadPhotoKey } from '../../game/photos';
 import { Banner, UnitThumb } from '../../ui/art';
 import { CATALOG } from '../../data/catalog';
+import { errataFor } from '../../data/errata';
 import { spearheadById, unitById } from '../../data/spearheads';
 import type { Spearhead } from '../../data/types';
 import { AbilityView, Card, SectionTitle, styles } from '../../ui/components';
@@ -21,6 +22,7 @@ export default function SpearheadScreen() {
       <Stack.Screen options={{ title: entry?.name ?? sh?.name }} />
       <Banner photoKey={spearheadPhotoKey(id)} faction={entry?.faction ?? sh?.faction} />
       <Text style={styles.muted}>{entry?.faction ?? sh?.faction}</Text>
+      <ErrataNote id={id} />
       {sh ? <FullRules sh={sh} /> : entry ? <RosterOnly general={entry.general} units={entry.units} note={entry.note} /> : null}
       {pdf ? (
         <Pressable onPress={() => Linking.openURL(pdf)}>
@@ -28,6 +30,22 @@ export default function SpearheadScreen() {
         </Pressable>
       ) : null}
     </ScrollView>
+  );
+}
+
+/** Official rules updates already applied to this army's data. */
+function ErrataNote({ id }: { id: string }) {
+  const changes = errataFor(id);
+  if (!changes.length) return null;
+  return (
+    <Card style={{ borderColor: C.gold, marginTop: 8 }}>
+      <Text style={styles.abilityName}>📜 {t('Updated by official rules updates')}</Text>
+      {changes.map((c, i) => (
+        <Text key={i} style={styles.body}>
+          • {c.text} <Text style={styles.muted}>({c.document})</Text>
+        </Text>
+      ))}
+    </Card>
   );
 }
 

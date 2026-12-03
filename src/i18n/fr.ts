@@ -339,7 +339,6 @@ export const FR: Record<string, string> = {
   // About the data
   "Data version": "Version des données",
   "Core rules": "Règles de base",
-  "Core Rules (April 2025 update) + Spearhead reference sheet": "Règles de base (mise à jour d’avril 2025) + fiche de référence Spearhead",
   "Spearhead list": "Liste des Spearheads",
   "{n} official Spearheads, checked {d}": "{n} Spearheads officiels, vérifiée le {d}",
   "Full rules entered": "Règles complètes saisies",
@@ -463,4 +462,12 @@ export const FR: Record<string, string> = {
   "No draw this round": "Pas de pioche ce round",
   "Call for Reinforcements: already used this turn (once per turn).": "Appel de renforts : déjà utilisé ce tour (une fois par tour).",
   "They already called for reinforcements this turn (once per turn).": "Il a déjà fait un Appel de renforts ce tour (une fois par tour).",
+  "Checked against the official downloads": "Vérifié avec les téléchargements officiels",
+  "never": "jamais",
+  "Rules updates applied": "Mises à jour des règles appliquées",
+  "Published {p} · applied {a}": "Publié le {p} · appliqué le {a}",
+  "Updated by official rules updates": "Modifié par les mises à jour officielles des règles",
+  "Behind terrain (Spearhead)": "Derrière un décor (Spearhead)",
+  "A target is behind a terrain feature for an attack if you can’t draw a straight line from the closest point of the attacking model’s base to the closest point of a target model’s base without crossing that terrain feature. (Rules Updates, November 2026.)": "Une cible est derrière un décor pour une attaque si on ne peut pas tracer une ligne droite du point le plus proche du socle de la figurine qui attaque jusqu’au point le plus proche du socle d’une figurine de la cible sans traverser ce décor. (Rules Updates, novembre 2026.)",
+  "Core Rules (April 2025 update) + Spearhead reference sheet + Rules Updates (November 2026)": "Règles de base (mise à jour d’avril 2025) + fiche de référence Spearhead + Rules Updates (novembre 2026)",
 };

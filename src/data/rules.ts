@@ -72,6 +72,12 @@ export const CORE_RULES: CoreRule[] = [
     tags: 'terrain hit -1',
   },
   {
+    id: 'behind-terrain',
+    title: 'Behind terrain (Spearhead)',
+    text: 'A target is behind a terrain feature for an attack if you can’t draw a straight line from the closest point of the attacking model’s base to the closest point of a target model’s base without crossing that terrain feature. (Rules Updates, November 2026.)',
+    tags: 'terrain cover line errata',
+  },
+  {
     id: 'obscuring',
     title: 'Obscuring (large terrain)',
     text: 'A unit behind or wholly on the terrain feature can’t be targeted by shooting attacks, unless it can FLY.',
